@@ -1,0 +1,2 @@
+code:
+  - read: { offset: 294, src_addr: 672, dst: 48 }
